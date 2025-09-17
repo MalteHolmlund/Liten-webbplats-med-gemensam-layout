@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+  <nav>
+    <a href="/">Start</a> |
+    <a href="/about">Om oss</a> |
+    <a href="/contact">Kontakt</a>
+  </nav>
+
+  {% block content %}{% endblock %}
+
+  <footer>Vi kan allt om bin.</footer>
+</body>
+</html>
